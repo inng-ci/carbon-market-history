@@ -1,0 +1,20 @@
+# --- 인증정보·AI 개인 설정 (AI 보안 체계 2026-12-25) ---
+# 인증정보 — 저장소에 올리지 않는다
+.env
+.env.*
+!.env.example
+*.pem
+*.pfx
+*.p12
+*.key
+id_rsa*
+id_ed25519*
+credentials*.json
+client_secret*.json
+token.json
+.netrc
+
+# AI 도구가 남기는 개인 설정
+.claude/settings.local.json
+.codex/
+.mcp.local.json
